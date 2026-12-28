@@ -47,7 +47,7 @@ Ubaidullah_MD
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/JawadTechXD/JawadTechXD/refs/heads/main/jawadmd.jpg" width="300" style="border-radius: 20px; box-shadow: 0 0 20px #00ffff;"/>
+  <img src="https://i.ibb.co/7ds5qQ9k/IMG-20261228-WA0112.webp" width="300" style="border-radius: 20px; box-shadow: 0 0 20px #00ffff;"/>
 </div>
 
 ---
@@ -82,7 +82,7 @@ Ubaidullah_MD
 
 ## 🚀 Pairing Dashboard
 
-> Securely link your device using the official JAWAD-MD pairing portals below: if connection issues may require vpn activation to fix this issue.
+> Securely link your device using the official Ubaidullah_Md pairing portals below: if connection issues may require vpn activation to fix this issue.
 
 <div align="center" style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap; padding:20px;">
 
@@ -100,8 +100,7 @@ Ubaidullah_MD
 
 ## 📡 DEPLOYMENT SITES
 
-<p align="center">Deploy your <strong>JAWAD-MD Bot</strong> with one click on your favorite hosting platforms.</p>
-
+<p align="center">Deploy your <strong>Ubaidullah_Md Bot</strong> with one click on your favorite hosting platforms.</p>
 
 <div align="center">
   <table>
@@ -206,7 +205,7 @@ Ubaidullah_MD
 ---
 
 <h2 align="center" style="color:#9D00FF; font-family:monospace; font-size:26px;">
-🧾 PROJECT STATS JAWAD-MD
+🧾 PROJECT STATS Ubaidullah_Md
 </h2>
 
 <div align="center" style="margin-top: 12px; margin-bottom: 20px; background:#0b0b0b; padding: 25px; border-radius: 12px; border: 2px solid #9D00FF; box-shadow: 0 0 20px #9D00FF; width: 95%;">
