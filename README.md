@@ -47,7 +47,7 @@ Ubaidullah_MD
 ---
 
 <div align="center">
-  <img src="https://i.ibb.co/7ds5qQ9k/IMG-20261228-WA0112.webp" width="300" style="border-radius: 20px; box-shadow: 0 0 20px #00ffff;"/>
+  <img src="https://i.ibb.co/7ds5qQ9k/IMG-20261228-WA0112.webp" width="100" style="border-radius: 20px; box-shadow: 0 0 20px #00ffff;"/>
 </div>
 
 ---
