@@ -1,4 +1,4 @@
-<h1 align="center" style="font-family: 'Orbitron', sans-serif; font-size: 42px; color: #00FFFF; text-shadow: 4 0 10px #00FFFF, 0 0 25px #0088FF;">
+<h1 align="center" style="font-family: 'Orbitron', sans-serif; font-size: 42px; color: #00FFFF; text-shadow: 4 0 15px #00FFFF, 0 0 25px #0088FF;">
 Ubaidullah_MD
 </h1>
 
@@ -47,7 +47,7 @@ Ubaidullah_MD
 ---
 
 <div align="center">
-  <img src="https://i.ibb.co/7ds5qQ9k/IMG-20261228-WA0112.webp" width="800" style="border-radius: 15px; box-shadow: 0 0 15px #00ffff;"/>
+  <img src="https://i.ibb.co/7ds5qQ9k/IMG-20261228-WA0112.webp" width="800" style="border-radius: 20px; box-shadow: 0 0 20px #00ffff;"/>
 </div>
 
 ---
